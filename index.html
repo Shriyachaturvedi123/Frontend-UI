@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BOGO Offer — UI</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="wrap" role="main" aria-labelledby="offerTitle">
+    <h2 id="offerTitle" class="title">YAY! It's BOGO</h2>
+
+    <!-- Option 1 -->
+    <label class="option" id="opt1" tabindex="0">
+      <div class="left">
+        <div class="radio" data-opt="1"><div class="dot"></div></div>
+        <div class="option-info">
+          <div class="heading">1 Unit <span class="tag">10% Off</span></div>
+          <div class="sub">Standard Price</div>
+        </div>
+      </div>
+      <div class="price">
+        <div class="now">$<span class="price-val">10.00</span> USD</div>
+        <div class="old">$24.00 USD</div>
+      </div>
+    </label>
+
+    <!-- Option 2 -->
+    <label class="option highlight" id="opt2" tabindex="0">
+      <div class="badge">MOST POPULAR</div>
+      <div class="left column">
+        <div class="radio selected" data-opt="2"><div class="dot"></div></div>
+        <div class="option-info">
+          <div class="heading">2 Unit <span class="tag">20% Off</span></div>
+          <div class="sub">Best value</div>
+        </div>
+
+        <div class="expanded" id="expandedArea">
+          <div class="select-grid">
+            <div class="select-row">
+              <label>#1</label>
+              <select id="size1">
+                <option>S</option><option>M</option><option>L</option>
+              </select>
+              <select id="color1">
+                <option>Black</option><option>White</option><option>Blue</option>
+              </select>
+            </div>
+            <div class="select-row">
+              <label>#2</label>
+              <select id="size2">
+                <option>S</option><option>M</option><option>L</option>
+              </select>
+              <select id="color2">
+                <option>Colour</option><option>Black</option><option>White</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="price">
+        <div class="now">$<span class="price-val">18.00</span> USD</div>
+        <div class="old">$24.00 USD</div>
+      </div>
+    </label>
+
+    <!-- Option 3 -->
+    <label class="option" id="opt3" tabindex="0">
+      <div class="left">
+        <div class="radio" data-opt="3"><div class="dot"></div></div>
+        <div class="option-info">
+          <div class="heading">3 Unit <span class="tag">30% Off</span></div>
+          <div class="sub">Bulk pack</div>
+        </div>
+      </div>
+      <div class="price">
+        <div class="now">$<span class="price-val">24.00</span> USD</div>
+        <div class="old">$24.00 USD</div>
+      </div>
+    </label>
+
+    <!-- Summary -->
+    <div class="summary">
+      <div class="free">Free Delivery</div>
+      <div class="total">Total : $<span id="total">18.00</span> USD</div>
+    </div>
+
+    <!-- Add to cart -->
+    <div class="add">
+      <button id="addBtn" class="btn">
+        <span style="font-size:18px">＋</span> Add to Cart 
+        <span class="count" id="cartCount">0</span>
+      </button>
+    </div>
+
+    <div class="powered">@ Powered by Pumper</div>
+  </main>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
